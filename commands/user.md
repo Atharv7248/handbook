@@ -1,8 +1,8 @@
 # wp user
 
-Manages users, along with their roles, capabilities, and meta.
+Manages WordPress users, including roles, capabilities, and user metadata.
 
-See references for [Roles and Capabilities](https://wordpress.org/documentation/article/roles-and-capabilities) and [WP User class](https://developer.wordpress.org/reference/classes/wp_user).
+See references for [Roles and Capabilities](https://wordpress.org/documentation/article/roles-and-capabilities) and [WP_User class](https://developer.wordpress.org/reference/classes/wp_user).
 
 ### EXAMPLES
 
