@@ -1,8 +1,8 @@
 # wp user
 
-Manages users, along with their roles, capabilities, and meta.
+Manages WordPress users, including their roles, capabilities, and user metadata.
 
-See references for [Roles and Capabilities](https://wordpress.org/documentation/article/roles-and-capabilities) and [WP User class](https://developer.wordpress.org/reference/classes/wp_user).
+See references for [Roles and Capabilities](https://wordpress.org/documentation/article/roles-and-capabilities) and the [WP_User class](https://developer.wordpress.org/reference/classes/wp_user).
 
 ### EXAMPLES
 
@@ -13,7 +13,7 @@ See references for [Roles and Capabilities](https://wordpress.org/documentation/
     # Create a new user.
     $ wp user create bob bob@example.com --role=author
     Success: Created user 3.
-    Password: k9**&amp;I4vNH(&amp;
+    Password: k9**&I4vNH(&
 
     # Update an existing user.
     $ wp user update 123 --display_name=Mary --user_pass=marypass
@@ -22,5 +22,3 @@ See references for [Roles and Capabilities](https://wordpress.org/documentation/
     # Delete user 123 and reassign posts to user 567
     $ wp user delete 123 --reassign=567
     Success: Removed user 123 from http://example.com.
-
-
