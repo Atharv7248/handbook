@@ -1,6 +1,6 @@
 # wp post
 
-Manages posts, content, and meta.
+Manages WordPress posts, including content, metadata, and post status.
 
 ### EXAMPLES
 
@@ -15,5 +15,4 @@ Manages posts, content, and meta.
     # Delete an existing post.
     $ wp post delete 123
     Success: Trashed post 123.
-
-
+    
